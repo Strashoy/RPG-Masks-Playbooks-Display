@@ -1,0 +1,299 @@
+package com.rolesencia.movespampa
+
+import android.R.string.no
+
+object MovimientosMasks {
+
+    val Estrella = listOf(
+        MovesMasks("Estrella","Las revistas de cotilleos",
+            "Cuando recurres a los cotilleos y rumores de la industria de la fama para " +
+                "buscar información sobre una figura importante " +
+                "de la ciudad, tira *+Superior*. Con un éxito, puedes " +
+                "hacerle preguntas al DJ. Con un 10+, haz tres. Con " +
+                "un 7-9, haz una:\n" +
+                "- ¿En qué anda metida?\n" +
+                "- ¿Por quién o qué se preocupa más?\n" +
+                "- ¿Qué aliados y enemigos tiene?\n" +
+                "- ¿Dónde y cuándo puedo encontrarla?\n" +
+                "- ¿Cómo podría hacer que fuera vulnerable ante mí?\n" +
+                "Con un fallo, puedes hacer una pregunta, pero esa " +
+                "figura se enterará de que muestras interés por ella."),
+        MovesMasks("Estrella","Pelea de gallos",
+            "Cuando te *enfrentas directamente a una amenaza* mientras un público te observa, te " +
+                    "puedes anotar una condición para tirar *+Superior* en " +
+                    "lugar de +Peligro."),
+        MovesMasks("Estrella","La hora del espectáculo",
+            "Cuando haces una " +
+                    "demostración vistosa de tus poderes, tira " +
+                    "*+Superior*. Con un 7-9, nombra a un PNJ que esté " +
+                    "presente. Con un 10+, nombre a dos PNJ que estén " +
+                    "presentes. Los PNJ así citados deben elegir entre: " +
+                    "proporcionar voluntariamente información o ayuda; " +
+                    "expresar admiración; pedirte ayuda.\nCon un fallo, tu " +
+                    "demostración hace que alguien se lo tome a mal."),
+        MovesMasks("Estrella","Hazme caso",
+            "Cuando reconfortas o apoyas a alguien " +
+                    "que admira de forma abierta tu celebridad, tira " +
+                    "*+Superior* en lugar de +Mundano."),
+        MovesMasks("Estrella","Fría y cruel",
+            "Cuando haces callar a alguien, tira " +
+                    "*+Superior*. Con un 10+, elige entre infligirle una " +
+                    "condición, hacer que pierda influencia sobre ti " +
+                    "o recibir influencia sobre esa persona. Con un " +
+                    "7-9, puedes elegir entre que ambos os inflijáis " +
+                    "una condición mutuamente o que ambos perdáis " +
+                    "influencia sobre el otro (a tu elección). Con un fallo, " +
+                    "esa persona obtiene influencia sobre ti.")
+    )
+    val Inocente = listOf(
+        MovesMasks("Inocente","Enmendar los errores","Cuando eres vulnerable " +
+                "mientras *reconfortas o apoyas* a alguien " +
+                "a quien tú o tu yo del futuro habéis combatido o " +
+                "herido, obtienes +2 a la tirada. Si fallas o si esa " +
+                "persona rehúsa abrirse a ti, te anotas una condición " +
+                "y *recibes un golpe poderoso.*"),
+        MovesMasks("Inocente","Aumentar en poder","Cuando *desencadenas tus poderes* para hacer algo que tu yo del futuro " +
+                "puede hacer, puedes tirar *+Salvador* en lugar de " +
+                "+Monstruo si te anotas una condición."),
+        MovesMasks("Inocente","Verlo a su modo","Cuando *rechazas la influencia de alguien* cuando te compara con tu " +
+                "yo del futuro, tira *+Salvador* en lugar de +nada. " +
+                "Cuando *aceptas la influencia de alguien* " +
+                "cuando te compara con tu yo del futuro, te anotas " +
+                "potencial."),
+        MovesMasks("Inocente","¿Esto qué es?","Cuando le pides a alguien consejo " +
+                "sobre el mundo moderno, esa persona tiene que " +
+                "decirte lo que piensa que deberías hacer o cómo deberías " +
+                "actuar. Si actúas de esa forma, eliminas una " +
+                "condición y modificas tu etiqueta Mundano hacia " +
+                "arriba y cualquier otra hacia abajo. Si actúas de esa " +
+                "forma y sale mal, te anotas potencial."),
+        MovesMasks("Inocente","Caballero Blanco","cuando pronuncias un " +
+                "discurso sobre la moralidad y el heroísmo, puedes " +
+                "*provocar a alguien* y tirar *+Salvador* en lugar de " +
+                "+Superior."),
+        MovesMasks("Inocente","Mártir","Cuando *recibes un golpe poderoso* " +
+                "mientras *defiendes a alguien o algo*, puedes" +
+                "modificar tu Salvador hacia arriba y cualquier " +
+                "otra etiqueta hacia abajo.")
+    )
+    val Compañero = listOf(
+        MovesMasks("Compañero","Tu otra mitad","Compartes un vínculo profundo con tu otra mitad. Sois más fuertes juntos que por separado, al menos\n" +
+                "por ahora. Si tu otra mitad es un Delincuente, Alienígena o Transformado, elige dos movimientos de " +
+                "su libreto: uno que tiene y otro que no. Recuerda que compartís muchas más cosas aparte de los movimientos. " +
+                "Por ejemplo, si tu otra mitad es una Alienígena, los dos procedéis de la misma dimensión/planeta, etc. En el caso de los demás libretos, compartes los extras básicos de tu otra mitad.")
+    )
+    val RecienNacido = listOf(
+        MovesMasks("Recién Nacido","No soy de por aquí","Cuando actúas de forma " +
+                "despistada, torpe y confusa para librarte de una " +
+                "situación mundana, tira *+Monstruo*. Con un éxito, " +
+                "creas una oportunidad, una distracción o una excusa " +
+                "plausible. Con un 7 – 9, sientes además todo el peso " +
+                "de estar haciendo el payaso y cómo la gente te mira. " +
+                "El DJ modifica una de tus etiquetas hacia arriba y otra " +
+                "hacia abajo. Con un fallo, no engañas a nadie y te has " +
+                "puesto en su punto de mira."),
+        MovesMasks("Recién Nacido","Milagro termodinámico","*Cuando reconfortas o apoyas a alguien* diciéndole lo que lo hace único, " +
+                "tira *+Monstruo* en lugar de +Mundano. Si se abre a " +
+                "ti, modificas Monstruo hacia arriba y Mundano hacia " +
+                "abajo. Si no lo hace, te anotas una condición."),
+        MovesMasks("Recién Nacido","Una mente propia","Tus poderes evolucionan y mutan. " +
+                "Cuando te ves frente a un obstáculo o amenaza de " +
+                "los que tus poderes no podrían ocuparse, te puedes " +
+                "anotar una condición para conseguir capacidades " +
+                "totalmente nuevas y adaptadas a la situación.\n" +
+                "Pierdes esos poderes cuando el peligro haya desaparecido."),
+        MovesMasks("Recién Nacido","Dañado","Obtienes una nueva condición denominada *Dañado*. Cuando la tengas anotada, recibes +1 a *recibir un golpe poderoso*.\n" +
+                "Para eliminar la condición Dañado, necesitas tiempo, ayuda externa, o equipamiento o capacidades especiales.)"),
+        MovesMasks("Recién Nacido","Regeneración","cuando quedas fuera de combate, " +
+                "puedes activar un procedimiento de activación de " +
+                "emergencia. Si lo haces, tu cuerpo experimenta " +
+                "una transformación impredecible y, en cuestión " +
+                "de instantes, estás de nuevo en pie y listo para la " +
+                "lucha. Eliminas 3 condiciones y elige tres puntos de " +
+                "la siguiente lista: " +
+                "- Cambia tu identidad o representación de género.\n" +
+                "- Cambia tu apariencia física.\n" +
+                "- Olvida todas tus lecciones.\n" +
+                "- Pierde un recuerdo importante sobre un compañero de equipo. Este pierde influencia sobre ti.\n" +
+                "- Cambia una de tus capacidades por otra del libreto del Recién Nacido.")
+    )
+    val Reformada = listOf(
+        MovesMasks("Reformada","¿Qué demonios, héroe?","Cuando señalas una injusticia que un héroe ha cometido, tira *+Peligro*. Con un éxito, obtienes influencia sobre él. " +
+                "Con un 7-9, elige uno. Con un 10+, elige 2.\n" +
+                "- Haces que admita su mala actuación.\n" +
+                "- Ganas a ojos de un testigo; obtienes influencia sobre él.\n" +
+                "- No atraes sobre ti su atención ni su rabia.\n" +
+                "Con un fallo, no te presta atención. Te anotas una condición (a su elección) y modificas Peligro hacia arriba y Salvador hacia abajo."),
+        MovesMasks("Reformada","El lado malo de la ciudad","Cuando *traspasas la máscara de un villano*, siempre puedes hacer una pregunta adicional (aunque falles).\n"+
+                "Cuando *traspasas la máscara de un héroe*, puedes añadir esta pregunta a la lista:\n" +
+                "-¿Cual ha sido tu momento más oscuro?"),
+        MovesMasks("Reformada","No tan diferente","cuando *provocas a alguien para que cometa un acto criminal o de villano*, puedes usar *Peligro* en lugar de Superior."),
+        MovesMasks("Reformada","Pasado oscuro","Cuando confiesas un crimen grave que cometiste cuando eras una villana y estás en " +
+                "presencia de alguien que se vio afectado, modifica " +
+                "Peligro hacia arriba y otra etiqueta hacia abajo. Di lo que hiciste y elige uno:\n" +
+                "- Durante el crimen, nadie salio gravemente herido.\n" +
+                "- No corres peligro legal debido a ese crimen.\n" +
+                "- No hay nadie que te busque fuera de la ley para castigarte por ese crimen."),
+        MovesMasks("Reformada","Desahogarte","Cuando cometes una fechoría o un delito menor sin víctimas, puedes eliminar una condición a tu elección."),
+        MovesMasks("Reformada","Hazme un favor","Cuando le pides un favor a un civil corriente al que conoces, tira *+Mundano*."+
+                "Con un 10+, te echará una mano. Con un 7-9, tendrás que prometerle algo por adelantado. Con un fallo, lo metes en alguna locura superheroica y va a sufrir por ello.")
+    )
+    val Simbolo = listOf(
+        MovesMasks("Símbolo","Acechar directamente","Cuando vigilas desde lejos un lugar o una persona, tira *+Mundano.* Con " +
+                "un 10+, haz dos preguntas. Con un 7 – 9, haz una.\n" +
+                "- ¿Cuál es el mejor camino para entrar o salir?\n" +
+                "- ¿Qué ha ocurrido aquí hace poco?\n" +
+                "- ¿Hay algo aquí que merezca la pena llevarse?\n" +
+                "- ¿Hay algo o alguien aquí que no sea lo que parece?\n" +
+                "- ¿De quién es este lugar?\n" +
+                "Con un fallo, te metes en un buen lío. El DJ te dirá por qué este no es un buen sitio."),
+        MovesMasks("Símbolo","Ni poderes ni casi entrenamiento","Te pasas " +
+                "el tiempo escogiendo nuevo equipamiento para " +
+                "mantenerte al nivel de los demás. Cada vez " +
+                "que escoges una nueva pieza de equipamiento, " +
+                "puedes anotarla como si fuera una nueva " +
+                "capacidad (si esta línea está vacía):\n" +
+                "_______________________________\n" +
+                "La primera vez que uses cada pieza de equipamiento " +
+                "para *enfrentarte directamente a una amenaza*, " +
+                "*desencadenar tus poderes* o *defender a alguien*, puedes tirar *+Mundano* en lugar de usar la etiqueta normal"),
+        MovesMasks("Símbolo","No te dejaré atrás","Cuando ayudas a un " +
+                "compañero de equipo, puedes gastar 2 puntos de " +
+                "la reserva del equipo para sumar +2 a su tirada."),
+        MovesMasks("Símbolo","Casi un superhéroe","Cuando sacas a relucir " +
+                "por primera vez tu nombre de superhéroe " +
+                "ante alguien importante (a tu elección), tira " +
+                "*+Salvador*. Si tienes éxito, ha oído hablar de ti; di " +
+                "de qué logros ha tenido noticia y a qué etiqueta " +
+                "piensa que corresponden. Con un 7 – 9, el DJ te " +
+                "dirá algo más que ha escuchado y te asignará " +
+                "una segunda etiqueta a su elección. Con un fallo, " +
+                "no te toma en serio o desconfía de ti y se marcha."),
+        MovesMasks("Símbolo","Vamos, Lucky","Tienes una mascota de algún " +
+                "tipo, un compañero más pequeño que te ayuda. " +
+                "Dale detalles. Elige tres movimientos básicos y " +
+                "cuéntale al DJ cómo te ayuda con ellos. Siempre " +
+                "que tu mascota pueda ayudarte, recibes +1 a ese " +
+                "movimiento. Si tu mascota recibe daño alguna vez, " +
+                "es como si tú hubieras *recibido un golpe poderoso.*"),
+        MovesMasks("Símbolo","¡Chúpate esa, Domiciano!","Si aguantas el\n" +
+                "tipo mientras te encuentras en peligro de forma\n" +
+                "dramática, usa *+Salvador* en lugar de +Peligro.\n" +
+                "cuando tires para *enfrentarte directamente a una amenaza.*")
+    )
+val Toro = listOf(
+    MovesMasks("Toro","Hecha a las buenas y a las malas","Cuando " +
+            "tengas anotada la condición *Furiosa*, obtienes +1 " +
+            "continuo a *desencadenar tus poderes*."),
+    MovesMasks("Toro","Tienes una cabeza que no te hace falta","Cuando *provocas a alguien con amenazas evidentes y demostraciones de fuerza*, tira " +
+            "*+Peligro* en lugar de +Superior"),
+    MovesMasks("Toro","A guantazo limpio","Cuando cargas hacia la " +
+            "lucha sin ponderar tus probabilidades, puedes " +
+            "modificar hacia arriba tu etiqueta Peligro y hacia " +
+            "abajo cualquier otra etiqueta."),
+    MovesMasks("Toro","Estar en el momento adecuado","Cuando " +
+            "*defiendes a alguien*, si tienes éxito puedes " +
+            "ganar 1 punto de reserva en lugar de elegir un " +
+            "punto de la lista de ese movimiento. Más tarde, " +
+            "cuando esa persona esté en peligro, podrás " +
+            "gastar tu reserva y aparecerás en la escena, lista para ayudar."),
+    MovesMasks("Toro","Como un elefante en una cacharrería","Cuando te *enfrentas directamente a una amenaza*, puedes elegir provocar un daño " +
+            "importante en el entorno y, a cambio, elegir una " +
+            "opción adicional de ese movimiento (aunque falles)."),
+    MovesMasks("Toro","¿Física? ¿Qué física?","Cuando *desencadenas tus poderes para abrirte paso a través de una barrera infranqueable*, tira " +
+            "*+Peligro* en lugar de +Monstruo.")
+)
+val Delincuente = listOf(
+    MovesMasks("Delincuente","Cabezota","Cuando alguien intenta *traspasar tu máscara*, *reconfortarte o apoyarte* o *provocarte*, puedes interferir. Tira *+Superior.* Si tienes éxito, ese alguien recibe un -2 a su tirada. Con un 10+, además puedes elegir entre obtener influencia sobre él o eliminar una de tus condiciones. Si es un fallo, esa persona obtiene un 10+ en su tirada, sin importar lo que haya sacado, y tú te anotas una condición a su elección."),
+    MovesMasks("Delincuente","¡No me importa lo que pienses!","Siempre que *rechaces la influencia de otro*, sumas +2 a la tirada."),
+    MovesMasks("Delincuente","¿Equipo? ¿Qué equipo?","Cuando usas la reserva del equipo de forma egoísta, puedes elegir entre eliminar una de tus condiciones o anotarte potencial. La primera vez que en una sesión uses la reserva del equipo para ayudar a un compañero de equipo, recibes +1 futuro."),
+    MovesMasks("Delincuente","Mente criminal","Cuando *valoras la situación*, siempre puedes formular una de las siguientes preguntas, aunque falles la tirada:\n" +
+            "- ¿Hay aquí algo que me resulte útil o valioso?\n" +
+            "- ¿Qué forma sería la mejor para enfurecer o provocar a ____________?\n" +
+            "- ¿Cuál es la mejor forma de entrar o de atravesar el lugar?"),
+    MovesMasks("Delincuente","Buscalíos","Cuando ayudas a un compañero de equipo y para ello usas acciones destructivas, criminales o que quebrantan las reglas, puedes darle +2 en vez de +1 cuando gastas puntos de la reserva del equipo."),
+    MovesMasks("Delincuente","¿Estás prestando atención?","Cuando engañas, distraes o timas a alguien, tira *+Superior*. Si tienes éxito, queda engañado al menos por un momento. Con 10+, elige tres. Con 7 – 9, elige dos.\n" +
+            "- Tienes una oportunidad.\n" +
+            "- Descubres una debilidad o defecto.\n" +
+            "- Tu objetivo queda confundido durante un tiempo.\n" +
+            "- Evitas más embrollos.\n" +
+            "Con un fallo, estás involucrado en un problema sin remedio y bajo presión. Anótate una condición."),
+    )
+val Condenada = listOf(
+    MovesMasks("Condenada","Visiones Siniestras","Tacha una casilla del contador de perdición para tener una visión acerca de la situación que te ocupa. Tras la visión, hazle una pregunta al DJ. Su respuesta será sincera."),
+    MovesMasks("Condenada","Poderes Infinitos","Tacha una casilla del contador de perdición para usar una capacidad de cualquier libreto (una única vez)."),
+    MovesMasks("Condenada","Portal","Tacha una casilla del contador de perdición para aparecer en una escena junto con cualquier personaje que elijas."),
+    MovesMasks("Condenada","Brillo Ardiente","Tacha una casilla del contador de perdición para ignorar uno de los requisitos que haya establecido el DJ para cuando recurres a los recursos de tu santuario."),
+    MovesMasks("Condenada","Fortalecida","Tacha una casilla del contador de perdición para usar un movimiento de adulto (una única vez)."),
+    MovesMasks("Condenada","Llega tu perdición","Enfréntate a ella y perece."),
+    )
+val Janus = listOf(
+    MovesMasks("Janus","La Máscara","Llevas una máscara y ocultas tu verdadera identidad. Elige qué etiqueta vas a intentar encarnar mientras llevas tu máscara puesta:\n❑ Monstruo ❑ Peligro ❑ Salvador ❑ Superior\nUna vez por sesión, puedes decir que tu identidad secreta o la heroíca intercambian tu etiqueta Mundano por la etiqueta de tu máscara. Cuando le revelas tu identidad secreta a alguien que todavía no la conocía, te anotas potencial."),
+    MovesMasks("Janus","Cara de Poker","Cuando te comprometes a salvar a alguien o a derrotar a un enemigo terrible, te anotas una condición y obtienes +1 continuo a todas las tiradas que hagas mientras persigues directamente ese objetivo.\nAl final de cualquier escena en la que no hayas hecho progresos hacia tu objetivo, te anotas otra condición. Cuando cumplas tu objetivo, te anotarás potencial."),
+    MovesMasks("Janus","Soy lo que ves","Cuando pasas un tiempo hablando con alguien sobre tu identidad secreta, puedes preguntarle qué etiqueta quiere imponerte. Su jugador te responderá sinceramente. Si aceptas lo que te dice, obtienes +1 futuro y escoges entre anotarte potencial o eliminar una condición."),
+    MovesMasks("Janus","Modales suaves","Cuando intentas usar tu identidad civil para engañar, hacerle una jugarreta o pasar desapercibida ante alguien, tira *+Mundano*. Si tienes éxito, se traga tu mentira. Con 7 – 9, elige uno:\n- Te sigue vigilando.\n- Te dejas atrás algo incriminatorio.\n- Te ves obligada a quedar como una tonta para que te crea.\nSi es un fallo, una de tus obligaciones civiles asoma su fea cabeza."),
+    MovesMasks("Janus","¡Yo te salvaré","Estás dispuesta a pagar un alto precio para mantener a tus seres queridos a salvo. Para *defender a un ser querido* como si hubieras sacado un 12+ en la tirada, debes elegir entre revelar tu identidad secreta ante alguien que te está observando o anotarte una condición."),
+    MovesMasks("Janus","Red peligrosa","Cuando revelas una trampa que has preparado con tus poderes para alguien, tira *+tu etiqueta de Máscara*. Si tienes éxito, tu oponente cae en ella y consigues un brecha o una oportunidad contra él. Con un 10+, obtienes +1 futuro para perseguirlo. Si es un fallo, la trampa lleva inadvertidamente a una situación peor.")
+)
+val Heredero = listOf(
+    MovesMasks("Heredero","Luchar por una buena causa","Cuando sacas los puños mientras te *enfrentas directamente a una amenaza*, puedes tirar *+Salvador* en vez de +Peligro. Si lo haces, no puedes elegir impresionar, sorprender ni asustar a tu enemigo."),
+    MovesMasks("Heredero","Sé lo que soy","Una vez por escena, cuando defiendas a un compañero de equipo, puedes modificar hacia arriba tu etiqueta Salvador y otra etiqueta hacia abajo, además de cualquier otro beneficio de ese movimiento (incluso si fallas). Si lo utilizas, añade 1 punto a la reserva del equipo."),
+    MovesMasks("Heredero","Palabras del pasado","Cuando buscas el consejo de uno de tus mayores o de un miembro de tu legado, cuéntale el problema al que te enfrentas y hazle una pregunta sobre el mismo.\n Te responderá con sinceridad y te dirá lo que hacer. Si le haces caso, recibes +1 continuo. Si sigues a tu aire, te anotas potencial."),
+    MovesMasks("Heredero","El legado importa","Cuando recibes influencia sobre alguien de tu legado (o le concedes influencia sobre ti), te anotas potencial y recibes +1 futuro. Cuando alguien de tu legado haga que tus etiquetas se modifiquen, te anotas potencial y recibes +1 futuro."),
+    MovesMasks("Heredero","Nunca rendirse, nunca retroceder","Cuando *recibes un golpe poderoso de alguien que tiene mucho más poder que tú*, usa este movimiento en lugar del movimiento básico. Tira *+Salvador*. Si tienes éxito, te mantienes firme y eliges uno. Con 7 – 9, te anotas una condición.\n- Consigues una oportunidad contra tu enemigo o ves una brecha.\n- Te recuperas del golpe y eso inspira a tu equipo; suma 1 punto a la reserva del equipo.\n- La atención del atacante sigue centrada en ti.\nSi fallas, caes duramente, pero dejas a tu enemigo desequilibrado y vulnerable."),
+    MovesMasks("Heredero","Símbolo de autoridad","Cuando le das a un PNJ una orden basada en una autoridad que reconoce, tira *+Salvador*. Si tienes éxito, ese PNJ elige uno:\n- Hace lo que le dices.- Se aparta de tu camino.\n- Te ataca con una desventaja.\n- Se queda inmóvil.\nCon un 10+, también recibes +1 futuro contra ese PNJ. Si es un fallo, el PNJ hará lo que le parezca oportuno y recibirás -1 futuro contra él.")
+)
+val Nova = listOf(
+    MovesMasks("Nova","Tormenta de realidad","Usas tus poderes para canalizar una ráfaga destructiva. Gasta 1 punto de combustión para *enfrentarte directamente contra una amenaza usando tus poderes* y tira *+Monstruo* en lugar de +Peligro. Si lo haces, vas a provocar daño colateral inintencionado, a menos que gastes otro punto de combustión."),
+    MovesMasks("Nova","Escudar","Recurres a un rápido campo de protección para detener un peligro. Gasta 1 punto de combustión para *defender a alguien de una amenaza inmediata*, y tira *+Monstruo* en lugar de +Salvador."),
+    MovesMasks("Nova","Constructos","Gasta 1 punto de combustión para crear con tus poderes cualquier objeto de, como mucho, el tamaño de una persona. Gasta 1 punto de combustión adicional para animarlo de forma independiente a ti. El constructo se disuelve al final de la escena."),
+    MovesMasks("Nova","Foso","Gasta 1 punto de combustión para crear una barrera que contendrá a las amenazas mientras mantengas tu atención centrada en ellas. El DJ puede pedirte que gastes otro punto de combustión si la barrera se ve amenazada por enemigos particularmente poderosos."),
+    MovesMasks("Nova","Adoración","Haces una tremenda demostración de tu poder. Gasta 1 punto de combustión para asombrar al público, que queda en silencio y muestra respeto y atención cuando *desencadenas tus poderes*."),
+    MovesMasks("Nova","Desplazamiento","Gasta 1 punto de combustión para desplazarte a cualquier lugar que elijas dentro de la escena. Te abres paso o evitas cualquier barrera o impedimento que haya en tu camino. Gasta un segundo punto de combustión para desplazarte a cualquier lugar en el que hayas estado previamente."),
+    MovesMasks("Nova","Potenciar","Gasta 1 punto de combustión para sobrealimentar con tus poderes los esfuerzos de un compañero de equipo, otorgándole un bonificador +1 a su tirada (igual que si hubieras gastado puntos de la reserva del equipo)."),
+    MovesMasks("Nova","Alerta elemental","Gasta 1 punto de combustión y anótate una condición para usar tus poderes y así abrir tu mente al mundo que te rodea. Puedes hacer cualquier pregunta sobre lo que te rodea y el DJ te contestará con sinceridad."),
+    MovesMasks("Nova","Arrebatar","Gasta 1 punto de combustión para usar tus poderes para hacerte con cualquier objeto (del tamaño de hasta una persona) que esté en poder de alguien que tengas a la vista."),
+    MovesMasks("Nova","Sobrecargar","Canalizas toda la capacidad de tus increíbles poderes para superar un obstáculo, modificar el entorno o extender tus sentidos.\nPuedes hacer una pregunta cualquiera sobre el mundo que te rodea y el DJ te contestará con sinceridad."),
+)
+val Alienigena = listOf(
+    MovesMasks("Alienígena","Pertenecer a dos mundos","Tienes los recursos que acompañan a tu posición. Cuando entablas contacto con tu pueblo, tira +Superior. Con un 10+, obtienes 3 puntos de reserva. Con un 7–9, obtienes 2 puntos de reserva. Con un fallo, obtienes 1 punto de reserva, pero tu gente te hace una petición incómoda. Puedes gastar tus puntos de reserva, a razón de 1 a 1, para:\n- Recibir una pieza útil de tecnología alienígena, que te permitirá usar una sola vez cualquier capacidad de otro libreto. Elige esa capacidad cuando gastes el punto de reserva.\n- Consultar el conocimiento de tu pueblo para hacerle una pregunta al DJ sobre la situación actual.\n- Eliminar una condición gracias al consueloque te proporciona contactar con tu hogar."),
+    MovesMasks("Alienígena","Tecnología Alien","Cuando usas tu tecnología alien para alterar un dispositivo humano, tira *+Monstruo*. Si tienes éxito, puedes crear un dispositivo que hará algo imposible una sola vez y después chisporroteará. Con 10+, elige uno:\n- Funciona extraordinariamente bien.\n- Consigues poder utilizar el dispositivo una vez más.\nCon un fallo, el dispositivo funciona, pero tiene un efecto secundario totalmente imprevisto que será revelado por el DJ cuando lo uses."),
+    MovesMasks("Alienígena","Costumbres alienígenas","Cuando haces caso omiso o socavas de forma evidente una costumbre de la Tierra que sea importante, modifica Superior hacia arriba y otra etiqueta hacia abajo."),
+    MovesMasks("Alienígena","Artesanía Kirby","Tienes un vehículo que procede de tu hogar. Detalla su aspecto y elige dos ventajas y dos debilidades. Cuando vuelas (o te mueves) en tu nave, puedes usarla para *desencadenar tus poderes*, *enfrentarte directamente a una amenaza* o *defender* usando +Superior en tu tirada.\n*Ventajas:* rápida y maniobrable; recubrimiento camaleónico; armamento potente; regeneración; salto entre dimensiones; cambio de tamaño; telepatía.\n*Debilidades:* necesita combustible extraño; vulnerable a _______; lenta y torpe; fácilmente detectable; sin armamento; difícil de reparar."),
+    MovesMasks("Alienígena","El mejor de ellos","Cuando *reconfortas o apoyas a alguien diciéndole cómo ejemplifica los mejores aspectos de la Tierra*, tira *+Monstruo* en lugar de +Mundano."),
+    MovesMasks("Alienígena","No somos tan diferentes después de todo","Cuando hablas sobre tu hogar, tira *+Monstruo*. Con un 10+, elige 2. Con 7 – 9, elige uno. Durante la conversación:\n- Confiesas un defecto de tu hogar. Añade 1 punto a la reserva del equipo.\n- Los engañas sobre tu hogar. Recibes influencia sobre ellos.- Describes las glorias de tu hogar. Eliminas una condición.\nSi es un fallo, revelas sin darte cuenta algo más sobre ti misma de lo que habías planeado. Cuéntales un secreto o vulnerabilidad que no habías compartido antes con los terrícolas.")
+)
+val Protegida = listOf(
+    MovesMasks("Protegida","He estado leyendo los archivos","Has aprendido acerca del mundo superhumano gracias a los recursos de tu mentora. Cuando te encuentres por primera vez con un monstruo superpoderoso (a tu elección), tira +Superior. Si tienes éxito, cuéntale al equipo un detalle importante que has aprendido durante tus estudios. El DJ te dirá lo que parece distinto a aquello que aprendiste (si fuera el caso). A continuación, con un 10+ le puedes hacer una pregunta al DJ y este te responderá con sinceridad. Si es un fallo, la situación queda totalmente fuera de tu campo de conocimiento. El DJ te dirá por qué."),
+    MovesMasks("Protegida","Capitán","Cuando *entráis en batalla como equipo*, suma 1 punto adicional a la reserva del equipo y recibes +1 futuro si eres la líder."),
+    MovesMasks("Protegida","Desahogar frustración","Cuando te *enfrentas directamente a una amenaza mientras estás Furiosa*, puedes tirar + la etiqueta que tu mentora rechaza y eliminar Furiosa."),
+    MovesMasks("Protegida","Charla junto al fuego","Cuando buscas el consejo de tu mentora, tira + la etiqueta que ella personifica. Si tienes éxito, te dirá qué hacer. Con un 10+, te anotas potencial si sigues su consejo y recibes +1 continuo mientras lo sigas. Con un 7 – 9, recibes +1 futuro para llevarlo a cabo si lo haces a su manera. Si es un fallo, no tiene tiempo para ti porque ha ocurrido algo importante y además te anotas una condición a elección del DJ."),
+    MovesMasks("Protegida","Sé consciente de tu entorno","Cuando *valores la situación antes de entrar en una pelea*, puedes hacer una pregunta adicional, aunque el resultado del movimiento sea un fallo."),
+    MovesMasks("Protegida","Tradición Heroica","Cuando le das a alguien el consejo que piensas que daría tu mentora, puedes tirar + la etiqueta que ella personifica para *reconfortar o apoyar a alguien* en lugar de tirar +Mundano."),
+)
+val Transformado = listOf(
+    MovesMasks("Transformado","No soy mi cuerpo","Cuando *recibes un golpe físico poderoso*, puedes tirar como si tuvieras anotadas dos condiciones menos. Si lo haces, con un 10+ debes elegir la forma en la que pierdes tu autocontrol de una forma horrible."),
+    MovesMasks("Transformado","No lo bastante humano","Cuando *te enfrentas directamente a una amenaza de una forma aterradora*, puedes anotarte una condición para elegir una opción adicional, incluso si sacas un fallo."),
+    MovesMasks("Transformado","Imparable","Cuando te abres paso a golpes por un escenario para llegar a algún sitio o escapar de algo, tira +Peligro. Si tienes éxito, el mundo se derrumba ante ti y llegas hasta donde quieres. Con un 7 – 9, elige uno: te anotas una condición, te dejas algo atrás o te llevas algo contigo. Si es un fallo, te abres paso a porrazos, pero provocas la devastación a tu paso o terminas en algún lugar peor, a decisión del DJ."),
+    MovesMasks("Transformado","Voy a por ti","Cuando te anotas una condición, recibes +1 futuro contra la persona a la que consideras más responsable de haberlo provocado."),
+    MovesMasks("Transformado","Desearía ser","Cuando reconfortas o apoyas a alguien, si le dices lo que más le envidias, puedes tirar *+Monstruo* en lugar de +Mundano."),
+    MovesMasks("Transformado","Sé el monstruo","Cuando recurres a tu forma monstruosa para aterrorizar, intimidar o acobardar a otros, tira *+Monstruo*. Si tienes éxito, se quedan deshechos y pasan a ser vulnerables ante ti o huyen. Con un 10+, elige uno. Con un 7 – 9, elige dos.\n- Asustas a otros a quienes no tenías intención de aterrorizar.\n- Hieres a alguien o rompes algo, lo que no debería haber ocurrido.\n- Después te sientes más monstruo; te anotas una condición (a elección del DJ).\nSi es un fallo, reaccionas con violencia, odio y paranoia y sufres la peor parte de ello.")
+)
+val ColeccionCompleta = listOf (
+        Simbolo,
+        Toro,
+        Delincuente,
+        Condenada,
+        Janus,
+        Heredero,
+        Nova,
+        Alienigena,
+        Protegida,
+        Transformado,
+        Inocente,
+        Compañero,
+        RecienNacido,
+        Reformada,
+        Estrella,
+    )
+}
